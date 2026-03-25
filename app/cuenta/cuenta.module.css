@@ -1,0 +1,163 @@
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 120px 40px 80px;
+}
+
+/* HEADER */
+.header {
+  margin-bottom: 100px;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.name {
+  font-size: 16px;
+}
+
+.email {
+  font-size: 14px;
+  color: #777;
+}
+
+.actions button {
+  margin-left: 20px;
+}
+
+/* GRID */
+.gridCuenta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px; 
+}
+
+/* TARJETAS */
+.cardCuenta {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 28px;
+
+  /* borde */
+  border: 1px solid #e5e5e5;
+
+  /* sombra */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+
+  transition: all 0.25s ease;
+}
+
+/* hover  */
+.cardCuenta:hover {
+  transform: translateY(-3px);
+
+  /*más profundidad al hover */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+/* HISTORIAL ocupa todo */
+.cardCuenta:first-child {
+  grid-column: span 2;
+}
+
+/* full width */
+.fullWidth {
+  grid-column: span 2;
+}
+
+/* TITULOS */
+.cardCuenta h2 {
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+/* PEDIDOS */
+.pedido {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 12px 0;
+
+  /* línea */
+  border-bottom: 1px solid #f2f2f2;
+
+  font-size: 13px;
+}
+
+/* ESTADOS */
+.estadoFinalizado {
+  color: #999; 
+}
+
+.estadoPendiente {
+  color: #d4a017; 
+}
+
+/* LINKS */
+.link {
+  margin-top: 15px;
+  display: inline-block;
+  font-size: 13px;
+  position: relative;
+}
+
+/* hover fino */
+.link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background: black;
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.link:hover::after {
+  opacity: 1;
+}
+
+/* TEXTOS */
+.cardCuenta p {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* ========================= */
+/* ubis tiendas */
+/* ========================= */
+
+.locationContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.locationInfo p {
+  margin: 6px 0;
+}
+
+/* MAPA */
+.mapContainer {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.map {
+  width: 100%;
+  height: 160px;
+  border: none;
+  transition: 0.3s ease;
+}
+
+/* hover elegante */
+.map:hover {
+  filter: grayscale(0%);
+}
